@@ -52,7 +52,7 @@ Please generate the full blog content now:
     }
     
     data = {
-        "model": "mixtral-8x7b-32768",  # Using Mixtral model via Groq
+        "model": "llama-3.1-8b-instant",  # Using Llama model via Groq
         "messages": [
             {
                 "role": "user",
